@@ -8,3 +8,4 @@
 ## UI
 - I can click a button to add a stock or fixed rate asset to my portfolio
 - I can click a button to create a category, and then add stocks into categories
+  - ideally, drag and drop would be good [(tutorial)](https://www.youtube.com/watch?v=4AHot187Lj0)
