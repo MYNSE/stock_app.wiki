@@ -1,7 +1,6 @@
 # Backlog
 
 ## Functionality
-- I have an API endpoint to add stocks to my portfolio.
 - I have an API endpoint to add fixed-rate assets to my portfolio.
 - I have an API endpoint to group stocks into categories to organize my portfolio
 
