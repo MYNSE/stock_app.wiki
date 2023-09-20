@@ -40,3 +40,4 @@ UI
  - dropdown at top of stocks tab to create and select multiple portfolios(low prio, we can just do the below idea)
  - var/exp becomes a plot that shows potential returns of different portfolios, everytime you calculate the var/exp it goes on the plot.
    - we could also have it go on a table, so you can import the portfolio and it auto-sets the allocations based on the saved values
+ - we need to think about having multiple users on the site at some point
