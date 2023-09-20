@@ -1,2 +1,2 @@
 Welcome to the stock_app wiki!
-Stupidest canban board
+This is developed by Kevin Wang and Richard He
