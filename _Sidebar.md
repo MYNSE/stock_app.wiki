@@ -7,6 +7,7 @@
 - Have user-specific sessions [check this out](https://www.askpython.com/python-modules/flask/flask-sessions)
 
 ## UI
-- I can click a button to add a stock or fixed rate asset to my portfolio
+- I can click a button to add a stock to my portfolio
+- I can click a button to add a fixed rate asset to my portfolio
 - I can click a button to create a category, and then add stocks into categories
   - ideally, drag and drop would be good [(tutorial)](https://www.youtube.com/watch?v=4AHot187Lj0)
