@@ -1,7 +1,6 @@
 # Backlog
 
 ## Functionality
-- I have an API endpoint to set gain values for GD parameters
 - I have an API endpoint to run the GD
 - I have an API endpoint to group stocks into categories to organize my portfolio
 - Add a data storage folder, and have the data download save CSVs to that folder
