@@ -1,6 +1,7 @@
 # Backlog
 
 ## Functionality
+- Rewrite the app file to call other functions and make requests based on their return value
 - I have an API endpoint to remove a stock from my current portfolio
 - I have an API endpoint to group stocks into categories to organize my portfolio
 - Add a data storage folder, and have the data download save CSVs to that folder
