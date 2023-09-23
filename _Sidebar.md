@@ -1,6 +1,7 @@
 # Backlog
 
 ## Functionality
+- Program can get the data in a format to run the GD
 - I have an API endpoint to run the GD
 - I have an API endpoint to group stocks into categories to organize my portfolio
 - Add a data storage folder, and have the data download save CSVs to that folder
