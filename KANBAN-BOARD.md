@@ -4,6 +4,8 @@ Task Name (your name)
 
 Write an [X] if the task is in code review
 
+Put finished tickets AT THE TOP of the "Done" section
+
 # In Progress/Code Review
 - I can click a button to add a stock to my portfolio (Richard)
 
