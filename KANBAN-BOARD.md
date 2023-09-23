@@ -6,6 +6,7 @@ Write an [X] if the task is in code review
 
 # In Progress/Code Review
 - I can click a button to add a stock to my portfolio (Richard)
+- Rewrite the app file to call other functions and make requests based on their return value
 
 # Done
 - I have an API endpoint to add stocks to my portfolio. (Kevin) [X]
