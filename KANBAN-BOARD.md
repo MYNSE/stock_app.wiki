@@ -8,6 +8,7 @@ Put finished tickets AT THE TOP of the "Done" section
 
 # In Progress/Code Review
 - I can click a button to add a stock to my portfolio (Richard)
+- I have an API endpoint to remove a stock from my current portfolio
 
 # Done
 - Rewrite the app file to call other functions and make requests based on their return value (Kevin)
