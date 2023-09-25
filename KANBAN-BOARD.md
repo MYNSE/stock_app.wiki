@@ -7,7 +7,7 @@ Write an [X] if the task is in code review
 Put finished tickets AT THE TOP of the "Done" section
 
 # In Progress/Code Review
-- I can click a button to add a stock to my portfolio (Kevin)
+- I can add and remove stocks from my portfolio (Kevin)
 
 # Done
 - I have an API endpoint to remove a stock from my current portfolio (Kevin)
