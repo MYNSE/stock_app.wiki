@@ -7,6 +7,7 @@ Write an [X] if the task is in code review
 Put finished tickets AT THE TOP of the "Done" section
 
 # In Progress/Code Review
+- I have an API endpoint to group stocks into categories to organize my portfolio (Kevin)
 
 # Done
 - I have an API endpoint to return all user data in a JSON format, and the website renders based on this json instead of current methods (Kevin)
