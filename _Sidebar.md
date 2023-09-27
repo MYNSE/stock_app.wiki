@@ -2,6 +2,7 @@
 
 ## Functionality
 - Add a data storage folder, and have the data download save CSVs to that folder
+- make a remove from category endpoint that only removes stock from category, not from the entire portfolio
 - think of a better way to add the company stuff from the frontend side of things eg. send a request on start-up and then add divs based on return value?
 - I have an API endpoint to display company names next to the stuff
 - Have user-specific sessions [check this out](https://www.askpython.com/python-modules/flask/flask-sessions)
