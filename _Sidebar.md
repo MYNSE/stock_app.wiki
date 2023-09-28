@@ -9,5 +9,7 @@
 
 ## UI
 - I can click a button to create a category, and then add stocks into categories
+- I can click a button to remove stocks from categories, or to remove them altogether
+- I can click and drag stocks into categories
 - I can click a button to add a fixed rate asset to my portfolio
 - drag and drop for categories? [(tutorial)](https://www.youtube.com/watch?v=4AHot187Lj0)
